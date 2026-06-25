@@ -31,7 +31,9 @@ on the JDK `HttpClient` with minimal dependencies.
 
 ## Installation
 
-Available on Maven Central. Add the core dependency:
+Available on Maven Central.
+
+### Maven
 
 ```xml
 <dependency>
@@ -41,15 +43,20 @@ Available on Maven Central. Add the core dependency:
 </dependency>
 ```
 
-For the Spring Boot integration, add the starter instead (it pulls in the core):
+### Gradle
 
-```xml
-<dependency>
-    <groupId>io.github.alhxe</groupId>
-    <artifactId>anthropic-java-spring-boot-starter</artifactId>
-    <version>1.0.0</version>
-</dependency>
+```kotlin
+// build.gradle.kts
+implementation("io.github.alhxe:anthropic-java-core:1.0.0")
 ```
+
+```groovy
+// build.gradle
+implementation 'io.github.alhxe:anthropic-java-core:1.0.0'
+```
+
+For the Spring Boot integration, use the starter instead (it pulls in the core):
+`anthropic-java-spring-boot-starter`.
 
 ## Usage
 
