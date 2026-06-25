@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Alhxe/anthropic-java/actions/workflows/ci.yml/badge.svg)](https://github.com/Alhxe/anthropic-java/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Java](https://img.shields.io/badge/Java-11%2B-blue.svg)](https://adoptium.net/)
+[![Java](https://img.shields.io/badge/Java-17%2B-blue.svg)](https://adoptium.net/)
 [![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)](https://github.com/Alhxe/anthropic-java/commits/master)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](https://github.com/Alhxe/anthropic-java/pulls)
 
@@ -19,7 +19,7 @@ on the JDK `HttpClient` with minimal dependencies.
 - Typed exceptions for API errors, authentication and rate limiting
 - Automatic retry with jittered exponential backoff, honouring `Retry-After`
 - Spring Boot starter with auto-configuration
-- Java 11+, minimal dependencies (JDK `HttpClient` + Jackson)
+- Java 17+, minimal dependencies (JDK `HttpClient` + Jackson)
 
 ## Modules
 
