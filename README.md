@@ -3,7 +3,7 @@
 [![CI](https://github.com/Alhxe/anthropic-java/actions/workflows/ci.yml/badge.svg)](https://github.com/Alhxe/anthropic-java/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Java](https://img.shields.io/badge/Java-11%2B-blue.svg)](https://adoptium.net/)
-[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)](https://github.com/Alhxe/anthropic-java/commits/main)
+[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg)](https://github.com/Alhxe/anthropic-java/commits/master)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](https://github.com/Alhxe/anthropic-java/pulls)
 
 Unofficial Java SDK for the [Anthropic API](https://docs.anthropic.com/), built
