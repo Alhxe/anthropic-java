@@ -14,22 +14,8 @@
     <name>anthropic-java-examples</name>
     <description>Usage examples for the Anthropic Java SDK</description>
 
-    <!-- Examples are not a published library. -->
-    <properties>
-        <maven.deploy.skip>true</maven.deploy.skip>
-    </properties>
-
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.sonatype.central</groupId>
-                <artifactId>central-publishing-maven-plugin</artifactId>
-                <configuration>
-                    <skipPublishing>true</skipPublishing>
-                </configuration>
-            </plugin>
-        </plugins>
-    </build>
+    <!-- Not published to Maven Central; excluded via excludeArtifacts in the
+         parent's central-publishing plugin configuration. -->
 
     <dependencies>
         <dependency>

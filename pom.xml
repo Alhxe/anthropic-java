@@ -64,7 +64,7 @@
         <maven-javadoc-plugin.version>3.8.0</maven-javadoc-plugin.version>
         <maven-jar-plugin.version>3.4.1</maven-jar-plugin.version>
         <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
-        <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
+        <central-publishing-maven-plugin.version>0.8.0</central-publishing-maven-plugin.version>
     </properties>
 
     <dependencyManagement>
@@ -150,8 +150,7 @@
                     <artifactId>maven-compiler-plugin</artifactId>
                     <version>${maven-compiler-plugin.version}</version>
                     <configuration>
-                        <source>${java.version}</source>
-                        <target>${java.version}</target>
+                        <release>${java.version}</release>
                         <encoding>UTF-8</encoding>
                     </configuration>
                 </plugin>
@@ -191,6 +190,7 @@
                     <version>${maven-javadoc-plugin.version}</version>
                     <configuration>
                         <encoding>UTF-8</encoding>
+                        <doclint>none</doclint>
                     </configuration>
                 </plugin>
                 <plugin>
@@ -207,6 +207,10 @@
                         <!-- Leave false to review on the portal before releasing;
                              set true to publish automatically. -->
                         <autoPublish>false</autoPublish>
+                        <!-- Examples module is not published (matched by artifactId). -->
+                        <excludeArtifacts>
+                            <excludeArtifact>anthropic-java-examples</excludeArtifact>
+                        </excludeArtifacts>
                     </configuration>
                 </plugin>
             </plugins>
