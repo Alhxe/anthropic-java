@@ -35,9 +35,9 @@ Add the core dependency (once published to Maven Central):
 
 ```xml
 <dependency>
-    <groupId>io.github.anthropic-java</groupId>
+    <groupId>io.github.alhxe</groupId>
     <artifactId>anthropic-java-core</artifactId>
-    <version>0.1.0</version>
+    <version>1.0.0</version>
 </dependency>
 ```
 
