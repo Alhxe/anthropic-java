@@ -31,12 +31,22 @@ on the JDK `HttpClient` with minimal dependencies.
 
 ## Installation
 
-Add the core dependency (once published to Maven Central):
+Available on Maven Central. Add the core dependency:
 
 ```xml
 <dependency>
     <groupId>io.github.alhxe</groupId>
     <artifactId>anthropic-java-core</artifactId>
+    <version>1.0.0</version>
+</dependency>
+```
+
+For the Spring Boot integration, add the starter instead (it pulls in the core):
+
+```xml
+<dependency>
+    <groupId>io.github.alhxe</groupId>
+    <artifactId>anthropic-java-spring-boot-starter</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
